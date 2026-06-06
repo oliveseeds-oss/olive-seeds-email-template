@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <title>Olive Seeds Design Studio – Launch Email</title>
+  <!--[if mso]>
+  <noscript>
+    <xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml>
+  </noscript>
+  <![endif]-->
+  <style>
+    /* ── Reset ── */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { margin: 0 !important; padding: 0 !important; background: #f5f0e8; font-family: Georgia, 'Times New Roman', serif; }
+    table { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ── Builder UI ── */
+    .builder-shell { background: #1a1a1a; min-height: 100vh; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    .builder-top { background: #111; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #333; position: sticky; top: 0; z-index: 100; }
+    .builder-top h1 { color: #c8a96e; font-size: 15px; font-weight: 600; letter-spacing: 0.5px; }
+    .builder-top .actions { display: flex; gap: 10px; }
+    .btn-export { background: #c8a96e; color: #111; border: none; padding: 8px 18px; border-radius: 6px; font-size: 13px; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+    .btn-export:hover { background: #b8945a; }
+    .btn-preview { background: transparent; color: #c8a96e; border: 1.5px solid #c8a96e; padding: 8px 18px; border-radius: 6px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+    .btn-preview:hover { background: #c8a96e22; }
+
+    /* ── Copy Metadata Panel ── */
+    .meta-panel { background: #161616; border-bottom: 1px solid #2a2a2a; padding: 16px 24px; }
+    .meta-panel h2 { color: #888; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; font-family: 'Segoe UI', sans-serif; }
+    .subject-options { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .subject-tag { background: #222; border: 1px solid #333; border-radius: 20px; padding: 5px 14px; font-size: 12px; color: #c8a96e; cursor: pointer; transition: all 0.2s; font-family: 'Segoe UI', sans-serif; }
+    .subject-tag:hover, .subject-tag.active { background: #c8a96e; color: #111; border-color: #c8a96e; }
+    .preview-options { display: flex; gap: 10px; flex-wrap: wrap; }
+    .preview-tag { background: #1e1e1e; border: 1px solid #2e2e2e; border-radius: 20px; padding: 5px 14px; font-size: 12px; color: #aaa; cursor: pointer; transition: all 0.2s; font-family: 'Segoe UI', sans-serif; }
+    .preview-tag:hover, .preview-tag.active { background: #2a2a2a; color: #fff; border-color: #555; }
+    .meta-label { font-size: 11px; color: #555; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 1px; font-family: 'Segoe UI', sans-serif; }
+
+    /* ── Main Layout ── */
+    .builder-body { display: flex; height: calc(100vh - 115px); overflow: hidden; }
+    .sidebar { width: 300px; min-width: 260px; background: #161616; border-right: 1px solid #222; overflow-y: auto; padding: 0; flex-shrink: 0; }
+    .preview-area { flex: 1; overflow-y: auto; display: flex; flex-direction: column; align-items: center; padding: 30px 20px; background: #111; }
+    .preview-label { color: #444; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px; font-family: 'Segoe UI', sans-serif; }
+
+    /* ── Sidebar Sections ── */
+    .sidebar-section { border-bottom: 1px solid #222; }
+    .sidebar-header { padding: 14px 18px; font-size: 12px; color: #888; text-transform: uppercase; letter-spacing: 1.2px; font-weight: 600; background: #1a1a1a; cursor: pointer; display: flex; align-items: center; justify-content: space-between; font-family: 'Segoe UI', sans-serif; }
+    .sidebar-header:hover { background: #1e1e1e; color: #c8a96e; }
+    .sidebar-header .arrow { transition: transform 0.2s; font-size: 10px; }
+    .sidebar-content { padding: 16px 18px; display: block; }
+    .sidebar-content.collapsed { display: none; }
+    .field-group { margin-bottom: 14px; }
+    .field-label { font-size: 11px; color: #666; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.8px; font-family: 'Segoe UI', sans-serif; }
+    .field-input { width: 100%; background: #1e1e1e; border: 1px solid #2d2d2d; border-radius: 6px; padding: 8px 10px; color: #ddd; font-size: 13px; outline: none; transition: border 0.2s; font-family: 'Segoe UI', sans-serif; }
+    .field-input:focus { border-color: #c8a96e; }
+    .field-textarea { resize: vertical; min-height: 70px; }
+    .field-color { width: 100%; height: 36px; border: 1px solid #2d2d2d; border-radius: 6px; cursor: pointer; background: none; padding: 3px; }
+
+    /* ── Image Upload Zones ── */
+    .upload-zone { border: 2px dashed #333; border-radius: 10px; padding: 18px 12px; text-align: center; cursor: pointer; transition: all 0.2s; background: #1a1a1a; margin-bottom: 12px; position: relative; overflow: hidden; }
+    .upload-zone:hover { border-color: #c8a96e; background: #1e1a14; }
+    .upload-zone.has-image { border-color: #4a8c5c; border-style: solid; }
+    .upload-zone input[type="file"] { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%; }
+    .upload-icon { font-size: 22px; margin-bottom: 6px; }
+    .upload-title { font-size: 12px; color: #c8a96e; font-weight: 600; font-family: 'Segoe UI', sans-serif; }
+    .upload-sub { font-size: 11px; color: #555; margin-top: 3px; font-family: 'Segoe UI', sans-serif; }
+    .upload-preview-thumb { width: 100%; height: 80px; object-fit: cover; border-radius: 6px; margin-top: 8px; display: none; }
+
+    /* ── Email Preview ── */
+    #email-preview-wrapper { width: 600px; max-width: 100%; background: #fff; border-radius: 4px; box-shadow: 0 8px 40px rgba(0,0,0,0.5); overflow: hidden; }
+
+    /* ── Copy Buttons ── */
+    .copy-toast { position: fixed; bottom: 30px; right: 30px; background: #4a8c5c; color: #fff; padding: 10px 20px; border-radius: 8px; font-size: 13px; font-family: 'Segoe UI', sans-serif; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity 0.3s; z-index: 999; }
+    .copy-toast.show { opacity: 1; }
+
+    /* ── Responsive sidebar ── */
+    @media (max-width: 900px) {
+      .builder-body { flex-direction: column; height: auto; }
+      .sidebar { width: 100%; border-right: none; border-bottom: 1px solid #222; max-height: 50vh; }
+      .preview-area { padding: 20px 10px; }
+      #email-preview-wrapper { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  BUILDER UI                                               -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<div class="builder-shell">
+
+  <!-- Top Bar -->
+  <div class="builder-top">
+    <h1>🌿 Olive Seeds — Email Template Builder</h1>
+    <div class="actions">
+      <button class="btn-preview" onclick="toggleMobileView()">📱 Mobile View</button>
+      <button class="btn-export" onclick="exportHTML()">⬇ Export HTML</button>
+    </div>
+  </div>
+
+  <!-- Metadata Panel -->
+  <div class="meta-panel">
+    <div style="display:flex; gap:40px; flex-wrap:wrap;">
+      <div>
+        <div class="meta-label">📧 Subject Line Options</div>
+        <div class="subject-options">
+          <span class="subject-tag active" onclick="selectSubject(this, 'Crafted for You. Delivered with Purpose.')">① Crafted for You. Delivered with Purpose.</span>
+          <span class="subject-tag" onclick="selectSubject(this, 'Engrave It. Design It. Experience It.')">② Engrave It. Design It. Experience It.</span>
+          <span class="subject-tag" onclick="selectSubject(this, 'Your Story, Carved in Every Detail 🌿')">③ Your Story, Carved in Every Detail 🌿</span>
+        </div>
+      </div>
+      <div>
+        <div class="meta-label">👁 Preview Text Options</div>
+        <div class="preview-options">
+          <span class="preview-tag active" onclick="selectPreview(this, 'Personalised gifts, digital tools & creative services — all in one studio.')">① Personalised gifts, digital tools & creative services…</span>
+          <span class="preview-tag" onclick="selectPreview(this, 'From laser-engraved keepsakes to powerful digital solutions — welcome to Olive Seeds.')">② From laser-engraved keepsakes to powerful digital solutions…</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Builder Body -->
+  <div class="builder-body">
+
+    <!-- ── SIDEBAR ── -->
+    <div class="sidebar">
+
+      <!-- Brand -->
+      <div class="sidebar-section">
+        <div class="sidebar-header" onclick="toggleSection('brand')">
+          🌿 Brand & Colors <span class="arrow" id="arr-brand">▾</span>
+        </div>
+        <div class="sidebar-content" id="sec-brand">
+          <div class="field-group">
+            <div class="field-label">Studio Name</div>
+            <input class="field-input" id="f-brand-name" value="Olive Seeds Design Studio" oninput="syncField('brand-name', this.value)">
+          </div>
+          <div class="field-group">
+            <div class="field-label">Tagline</div>
+            <input class="field-input" id="f-tagline" value="Crafted with Intention. Designed to Last." oninput="syncField('tagline', this.value)">
+          </div>
+          <div class="field-group">
+            <div class="field-label">Primary Colour</div>
+            <input type="color" class="field-color" id="f-primary-color" value="#4a8c5c" oninput="syncColor('primary', this.value)">
+          </div>
+          <div class="field-group">
+            <div class="field-label">Accent / Gold</div>
+            <input type="color" class="field-color" id="f-accent-color" value="#c8a96e" oninput="syncColor('accent', this.value)">
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero -->
+      <div class="sidebar-section">
+        <div class="sidebar-header" onclick="toggleSection('hero')">
+          🦸 Hero Section <span class="arrow" id="arr-hero">▾</span>
+        </div>
+        <div class="sidebar-content" id="sec-hero">
+          <div class="field-group">
+            <div class="field-label">Hero Headline</div>
+            <textarea class="field-input field-textarea" id="f-hero-headline" oninput="syncField('hero-headline', this.value)">Where Craft Meets Digital — Everything Your Brand Needs, Under One Roof.</textarea>
+          </div>
+          <div class="field-group">
+            <div class="field-label">Hero Subheadline</div>
+            <textarea class="field-input field-textarea" id="f-hero-sub" oninput="syncField('hero-sub', this.value)">Engraved products. Digital downloads. Creative services. Precision-crafted for people who care about quality.</textarea>
+          </div>
+          <div class="field-group">
+            <div class="field-label">CTA Button Text</div>
+            <input class="field-input" id="f-cta-text" value="Shop the Collection →" oninput="syncField('cta-text', this.value)">
+          </div>
+          <div class="field-group">
+            <div class="field-label">CTA Link URL</div>
+            <input class="field-input" id="f-cta-url" value="https://oliveseedsdesign.com" oninput="syncCTAUrl(this.value)">
+          </div>
+          <div class="field-group">
+            <div class="field-label">Hero Image Upload</div>
+            <div class="upload-zone" id="hero-zone">
+              <input type="file" accept="image/*" onchange="handleImageUpload(this, 'hero-img', 'hero-zone', 'hero-thumb')">
+              <div class="upload-icon">🖼</div>
+              <div class="upload-title">Upload Hero Image</div>
+              <div class="upload-sub">Lifestyle / studio shot · 600×340px ideal</div>
+              <img class="upload-preview-thumb" id="hero-thumb" src="" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Products -->
+      <div class="sidebar-section">
+        <div class="sidebar-header" onclick="toggleSection('products')">
+          🛍 Product Images <span class="arrow" id="arr-products">▾</span>
+        </div>
+        <div class="sidebar-content" id="sec-products">
+          <div class="field-group">
+            <div class="field-label">Engraved Product Image</div>
+            <div class="upload-zone" id="eng-zone">
+              <input type="file" accept="image/*" onchange="handleImageUpload(this, 'eng-img', 'eng-zone', 'eng-thumb')">
+              <div class="upload-icon">🔏</div>
+              <div class="upload-title">Upload Engraved Product</div>
+              <div class="upload-sub">Wood / metal / glass · 280×220px ideal</div>
+              <img class="upload-preview-thumb" id="eng-thumb" src="" alt="">
+            </div>
+          </div>
+          <div class="field-group">
+            <div class="field-label">Digital Product Image</div>
+            <div class="upload-zone" id="dig-zone">
+              <input type="file" accept="image/*" onchange="handleImageUpload(this, 'dig-img', 'dig-zone', 'dig-thumb')">
+              <div class="upload-icon">💾</div>
+              <div class="upload-title">Upload Digital Product</div>
+              <div class="upload-sub">Template / mockup · 280×220px ideal</div>
+              <img class="upload-preview-thumb" id="dig-thumb" src="" alt="">
+            </div>
+          </div>
+          <div class="field-group">
+            <div class="field-label">Digital Service Image</div>
+            <div class="upload-zone" id="svc-zone">
+              <input type="file" accept="image/*" onchange="handleImageUpload(this, 'svc-img', 'svc-zone', 'svc-thumb')">
+              <div class="upload-icon">⚙️</div>
+              <div class="upload-title">Upload Service Visual</div>
+              <div class="upload-sub">Design / branding · 560×200px ideal</div>
+              <img class="upload-preview-thumb" id="svc-thumb" src="" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Body Copy -->
+      <div class="sidebar-section">
+        <div class="sidebar-header" onclick="toggleSection('copy')">
+          ✍️ Body Copy <span class="arrow" id="arr-copy">▾</span>
+        </div>
+        <div class="sidebar-content collapsed" id="sec-copy">
+          <div class="field-group">
+            <div class="field-label">Paragraph 1</div>
+            <textarea class="field-input field-textarea" id="f-p1" oninput="syncField('p1', this.value)">Every product from Olive Seeds carries a story. Our laser-engraved gifts transform ordinary objects into lasting memories — whether it's a personalised name plate, a custom jewellery box, or a branded corporate keepsake. Each piece is precision-crafted to order.</textarea>
+          </div>
+          <div class="field-group">
+            <div class="field-label">Paragraph 2</div>
+            <textarea class="field-input field-textarea" id="f-p2" oninput="syncField('p2', this.value)">Our digital products give you instant creative power — editable Canva templates, printable planners, and brand kits designed for entrepreneurs who mean business. Download once, use forever, look like a pro every time.</textarea>
+          </div>
+          <div class="field-group">
+            <div class="field-label">Paragraph 3</div>
+            <textarea class="field-input field-textarea" id="f-p3" oninput="syncField('p3', this.value)">Need something built from scratch? Our digital services cover logo design, social media branding, and custom graphic solutions. We collaborate with you from concept to completion — with olive branch warmth and studio-grade precision.</textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial -->
+      <div class="sidebar-section">
+        <div class="sidebar-header" onclick="toggleSection('proof')">
+          ⭐ Social Proof <span class="arrow" id="arr-proof">▾</span>
+        </div>
+        <div class="sidebar-content collapsed" id="sec-proof">
+          <div class="field-group">
+            <div class="field-label">Testimonial Quote</div>
+            <textarea class="field-input field-textarea" id="f-quote" oninput="syncField('quote', this.value)">"Olive Seeds made our corporate gifting extraordinary. The engraved boxes arrived flawlessly — our clients were genuinely moved."</textarea>
+          </div>
+          <div class="field-group">
+            <div class="field-label">Customer Name & Role</div>
+            <input class="field-input" id="f-customer" value="Meera R., Director — Bloom Interiors" oninput="syncField('customer', this.value)">
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="sidebar-section">
+        <div class="sidebar-header" onclick="toggleSection('footer')">
+          📌 Footer <span class="arrow" id="arr-footer">▾</span>
+        </div>
+        <div class="sidebar-content collapsed" id="sec-footer">
+          <div class="field-group">
+            <div class="field-label">Studio Address</div>
+            <input class="field-input" id="f-address" value="Olive Seeds Design Studio, Tiruppur, Tamil Nadu, India" oninput="syncField('address', this.value)">
+          </div>
+          <div class="field-group">
+            <div class="field-label">Instagram URL</div>
+            <input class="field-input" id="f-insta" value="https://instagram.com/oliveseedsdesign" oninput="syncSocialUrl('insta', this.value)">
+          </div>
+          <div class="field-group">
+            <div class="field-label">Facebook URL</div>
+            <input class="field-input" id="f-fb" value="https://facebook.com/oliveseedsdesign" oninput="syncSocialUrl('fb', this.value)">
+          </div>
+          <div class="field-group">
+            <div class="field-label">Unsubscribe URL</div>
+            <input class="field-input" id="f-unsub" value="https://oliveseedsdesign.com/unsubscribe" oninput="syncSocialUrl('unsub', this.value)">
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /sidebar -->
+
+    <!-- ── PREVIEW ── -->
+    <div class="preview-area">
+      <div class="preview-label">LIVE EMAIL PREVIEW · 600px</div>
+      <div id="email-preview-wrapper">
+
+        <!-- ════════════════════════════════════════ -->
+        <!--  THE ACTUAL EMAIL HTML (600px)           -->
+        <!-- ════════════════════════════════════════ -->
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="600" style="width:600px;max-width:600px;margin:0 auto;background:#ffffff;">
+          <tbody>
+
+            <!-- ── NAV BAR ── -->
+            <tr>
+              <td style="background:#1c2b1e;padding:0;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                  <tr>
+                    <td style="padding:14px 28px;">
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                        <tr>
+                          <td style="vertical-align:middle;">
+                            <!-- Logo -->
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                              <tr>
+                                <td style="width:36px;height:36px;background:#c8a96e;border-radius:50%;text-align:center;vertical-align:middle;font-size:18px;line-height:36px;">🌿</td>
+                                <td style="padding-left:10px;vertical-align:middle;">
+                                  <div id="brand-name" style="font-family:Georgia,'Times New Roman',serif;font-size:15px;font-weight:700;color:#c8a96e;letter-spacing:0.5px;line-height:1.2;">Olive Seeds Design Studio</div>
+                                  <div id="tagline" style="font-family:Georgia,'Times New Roman',serif;font-size:10px;color:#7a9e7e;letter-spacing:1px;margin-top:2px;">Crafted with Intention. Designed to Last.</div>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                          <td style="vertical-align:middle;text-align:right;">
+                            <span style="font-family:Georgia,'Times New Roman',serif;font-size:11px;color:#7a9e7e;margin-left:14px;">Shop</span>
+                            <span style="font-family:Georgia,'Times New Roman',serif;font-size:11px;color:#7a9e7e;margin-left:14px;">About</span>
+                            <span style="font-family:Georgia,'Times New Roman',serif;font-size:11px;color:#7a9e7e;margin-left:14px;">Contact</span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- ── HERO IMAGE ── -->
+            <tr>
+              <td style="padding:0;position:relative;">
+                <div id="hero-img" style="width:600px;height:300px;background:linear-gradient(135deg,#1c2b1e 0%,#2d4a31 50%,#c8a96e22 100%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;">
+                  <div style="position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(200,169,110,0.04) 0,rgba(200,169,110,0.04) 1px,transparent 0,transparent 50%);background-size:14px 14px;"></div>
+                  <div style="text-align:center;position:relative;z-index:1;">
+                    <div style="font-size:40px;margin-bottom:8px;">🌿</div>
+                    <div style="font-family:Georgia,serif;font-size:13px;color:#c8a96e;letter-spacing:2px;text-transform:uppercase;">Hero Image · 600 × 300px</div>
+                    <div style="font-family:Georgia,serif;font-size:11px;color:#7a9e7e;margin-top:6px;">Upload via sidebar → Hero Section</div>
+                  </div>
+                </div>
+              </td>
+            </tr>
+
+            <!-- ── HERO TEXT ── -->
+            <tr>
+              <td style="background:#f9f5ee;padding:42px 40px 36px;text-align:center;">
+                <div style="display:inline-block;background:#c8a96e;color:#1c2b1e;font-family:Georgia,'Times New Roman',serif;font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:5px 16px;border-radius:20px;margin-bottom:20px;">New Launch — 2025</div>
+                <h1 id="hero-headline" style="font-family:Georgia,'Times New Roman',serif;font-size:30px;font-weight:700;color:#1c2b1e;line-height:1.35;margin:0 0 18px;">Where Craft Meets Digital — Everything Your Brand Needs, Under One Roof.</h1>
+                <p id="hero-sub" style="font-family:Georgia,'Times New Roman',serif;font-size:16px;color:#4a6650;line-height:1.7;margin:0 0 28px;">Engraved products. Digital downloads. Creative services.<br>Precision-crafted for people who care about quality.</p>
+                <a id="cta-btn" href="https://oliveseedsdesign.com" style="display:inline-block;background:#4a8c5c;color:#ffffff;font-family:Georgia,'Times New Roman',serif;font-size:15px;font-weight:700;padding:14px 36px;border-radius:4px;text-decoration:none;letter-spacing:0.5px;" id="cta-text">Shop the Collection →</a>
+              </td>
+            </tr>
+
+            <!-- ── DIVIDER ── -->
+            <tr><td style="padding:0 40px;"><hr style="border:none;border-top:1px solid #e0d8c8;margin:0;"></td></tr>
+
+            <!-- ── BODY COPY ── -->
+            <tr>
+              <td style="padding:36px 40px 10px;">
+                <p id="p1" style="font-family:Georgia,'Times New Roman',serif;font-size:15px;color:#333;line-height:1.8;margin:0 0 20px;">Every product from Olive Seeds carries a story. Our laser-engraved gifts transform ordinary objects into lasting memories — whether it's a personalised name plate, a custom jewellery box, or a branded corporate keepsake. Each piece is precision-crafted to order.</p>
+                <p id="p2" style="font-family:Georgia,'Times New Roman',serif;font-size:15px;color:#333;line-height:1.8;margin:0 0 20px;">Our digital products give you instant creative power — editable Canva templates, printable planners, and brand kits designed for entrepreneurs who mean business. Download once, use forever, look like a pro every time.</p>
+                <p id="p3" style="font-family:Georgia,'Times New Roman',serif;font-size:15px;color:#333;line-height:1.8;margin:0 0 20px;">Need something built from scratch? Our digital services cover logo design, social media branding, and custom graphic solutions. We collaborate with you from concept to completion — with olive branch warmth and studio-grade precision.</p>
+              </td>
+            </tr>
+
+            <!-- ── PRODUCT GRID ── -->
+            <tr>
+              <td style="padding:10px 30px 30px;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                  <tr>
+                    <!-- Engraved Product Card -->
+                    <td style="width:48%;vertical-align:top;padding:8px;">
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border:1px solid #e0d8c8;border-radius:8px;overflow:hidden;">
+                        <tr>
+                          <td style="padding:0;">
+                            <div id="eng-img" style="width:100%;height:160px;background:linear-gradient(135deg,#2d4a31,#4a8c5c);display:flex;align-items:center;justify-content:center;font-size:32px;">🔏</div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td style="padding:16px;">
+                            <div style="font-family:Georgia,serif;font-size:10px;color:#c8a96e;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;">Engraved Products</div>
+                            <div style="font-family:Georgia,serif;font-size:14px;font-weight:700;color:#1c2b1e;margin-bottom:8px;">Personalised Keepsakes</div>
+                            <div style="font-family:Georgia,serif;font-size:12px;color:#666;line-height:1.6;">Custom laser-engraved gifts crafted with precision for every occasion.</div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <!-- Digital Product Card -->
+                    <td style="width:48%;vertical-align:top;padding:8px;">
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border:1px solid #e0d8c8;border-radius:8px;overflow:hidden;">
+                        <tr>
+                          <td style="padding:0;">
+                            <div id="dig-img" style="width:100%;height:160px;background:linear-gradient(135deg,#c8a96e,#b8945a);display:flex;align-items:center;justify-content:center;font-size:32px;">💾</div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td style="padding:16px;">
+                            <div style="font-family:Georgia,serif;font-size:10px;color:#c8a96e;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;">Digital Products</div>
+                            <div style="font-family:Georgia,serif;font-size:14px;font-weight:700;color:#1c2b1e;margin-bottom:8px;">Instant Downloads</div>
+                            <div style="font-family:Georgia,serif;font-size:12px;color:#666;line-height:1.6;">Templates, planners & brand kits ready to use the moment you download.</div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- ── SERVICE WIDE CARD ── -->
+            <tr>
+              <td style="padding:0 38px 30px;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border:1px solid #e0d8c8;border-radius:8px;overflow:hidden;">
+                  <tr>
+                    <td style="padding:0;">
+                      <div id="svc-img" style="width:100%;height:140px;background:linear-gradient(135deg,#1c2b1e 0%,#2d4a31 60%,#4a8c5c 100%);display:flex;align-items:center;justify-content:center;">
+                        <div style="text-align:center;">
+                          <div style="font-size:28px;">⚙️</div>
+                          <div style="font-family:Georgia,serif;font-size:11px;color:#c8a96e;letter-spacing:2px;margin-top:6px;text-transform:uppercase;">Digital Services · Full-Width Visual</div>
+                        </div>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:20px 22px;">
+                      <div style="font-family:Georgia,serif;font-size:10px;color:#c8a96e;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;">Digital Services</div>
+                      <div style="font-family:Georgia,serif;font-size:16px;font-weight:700;color:#1c2b1e;margin-bottom:8px;">Custom Branding & Design Solutions</div>
+                      <div style="font-family:Georgia,serif;font-size:13px;color:#555;line-height:1.7;">Logo design · Social media graphics · Complete brand identity systems. Built collaboratively — delivered with precision.</div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- ── SOCIAL PROOF / FEATURE GRID ── -->
+            <tr>
+              <td style="background:#1c2b1e;padding:36px 40px;">
+                <div style="font-family:Georgia,serif;font-size:10px;color:#c8a96e;letter-spacing:2.5px;text-transform:uppercase;text-align:center;margin-bottom:24px;">Why Olive Seeds</div>
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                  <tr>
+                    <td style="width:48%;vertical-align:top;padding-right:16px;">
+                      <!-- Testimonial -->
+                      <div style="background:#253829;border-left:3px solid #c8a96e;padding:20px;border-radius:4px;">
+                        <div style="font-size:22px;color:#c8a96e;margin-bottom:8px;">❝</div>
+                        <p id="quote" style="font-family:Georgia,'Times New Roman',serif;font-size:13px;color:#d4c9b0;line-height:1.75;font-style:italic;margin:0 0 14px;">"Olive Seeds made our corporate gifting extraordinary. The engraved boxes arrived flawlessly — our clients were genuinely moved."</p>
+                        <div id="customer" style="font-family:Georgia,serif;font-size:11px;color:#7a9e7e;letter-spacing:0.5px;">Meera R., Director — Bloom Interiors</div>
+                        <div style="margin-top:8px;color:#c8a96e;font-size:12px;">★★★★★</div>
+                      </div>
+                    </td>
+                    <td style="width:48%;vertical-align:top;padding-left:16px;">
+                      <!-- Benefits -->
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                        <tr><td style="padding:0 0 14px;">
+                          <div style="display:flex;align-items:flex-start;">
+                            <span style="font-size:18px;margin-right:10px;flex-shrink:0;">✅</span>
+                            <div>
+                              <div style="font-family:Georgia,serif;font-size:13px;font-weight:700;color:#c8a96e;margin-bottom:3px;">Made-to-Order Precision</div>
+                              <div style="font-family:Georgia,serif;font-size:11px;color:#7a9e7e;line-height:1.5;">Every engraved piece is unique, produced exactly to your specification.</div>
+                            </div>
+                          </div>
+                        </td></tr>
+                        <tr><td style="padding:0 0 14px;">
+                          <div style="display:flex;align-items:flex-start;">
+                            <span style="font-size:18px;margin-right:10px;flex-shrink:0;">⚡</span>
+                            <div>
+                              <div style="font-family:Georgia,serif;font-size:13px;font-weight:700;color:#c8a96e;margin-bottom:3px;">Instant Digital Access</div>
+                              <div style="font-family:Georgia,serif;font-size:11px;color:#7a9e7e;line-height:1.5;">Download and use professional-grade templates immediately.</div>
+                            </div>
+                          </div>
+                        </td></tr>
+                        <tr><td style="padding:0;">
+                          <div style="display:flex;align-items:flex-start;">
+                            <span style="font-size:18px;margin-right:10px;flex-shrink:0;">🤝</span>
+                            <div>
+                              <div style="font-family:Georgia,serif;font-size:13px;font-weight:700;color:#c8a96e;margin-bottom:3px;">Collaborative Services</div>
+                              <div style="font-family:Georgia,serif;font-size:11px;color:#7a9e7e;line-height:1.5;">We partner with you from vision through final delivery.</div>
+                            </div>
+                          </div>
+                        </td></tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- ── FINAL CTA BANNER ── -->
+            <tr>
+              <td style="background:#c8a96e;padding:32px 40px;text-align:center;">
+                <div style="font-family:Georgia,serif;font-size:22px;font-weight:700;color:#1c2b1e;margin-bottom:10px;">Ready to Create Something Memorable?</div>
+                <div style="font-family:Georgia,serif;font-size:14px;color:#5a3e1a;margin-bottom:22px;">Browse our full range of engraved gifts, digital downloads & creative services.</div>
+                <a href="https://oliveseedsdesign.com" style="display:inline-block;background:#1c2b1e;color:#c8a96e;font-family:Georgia,serif;font-size:14px;font-weight:700;padding:13px 34px;border-radius:4px;text-decoration:none;letter-spacing:0.5px;">Explore Olive Seeds →</a>
+              </td>
+            </tr>
+
+            <!-- ── FOOTER ── -->
+            <tr>
+              <td style="background:#111d13;padding:28px 40px;text-align:center;">
+                <!-- Social Icons -->
+                <div style="margin-bottom:18px;">
+                  <a id="footer-insta" href="https://instagram.com/oliveseedsdesign" style="display:inline-block;width:34px;height:34px;background:#253829;border-radius:50%;text-align:center;line-height:34px;font-size:16px;margin:0 5px;text-decoration:none;">📸</a>
+                  <a id="footer-fb" href="https://facebook.com/oliveseedsdesign" style="display:inline-block;width:34px;height:34px;background:#253829;border-radius:50%;text-align:center;line-height:34px;font-size:16px;margin:0 5px;text-decoration:none;">👥</a>
+                  <a href="https://wa.me/91XXXXXXXXXX" style="display:inline-block;width:34px;height:34px;background:#253829;border-radius:50%;text-align:center;line-height:34px;font-size:16px;margin:0 5px;text-decoration:none;">💬</a>
+                </div>
+                <!-- Brand -->
+                <div style="font-family:Georgia,serif;font-size:14px;color:#c8a96e;font-weight:700;margin-bottom:6px;">🌿 Olive Seeds Design Studio</div>
+                <!-- Address -->
+                <div id="address" style="font-family:Georgia,serif;font-size:11px;color:#4a6650;margin-bottom:12px;line-height:1.6;">Olive Seeds Design Studio, Tiruppur, Tamil Nadu, India</div>
+                <!-- Links -->
+                <div style="font-family:Georgia,serif;font-size:11px;color:#4a6650;margin-bottom:12px;">
+                  <a href="https://oliveseedsdesign.com" style="color:#7a9e7e;text-decoration:underline;">Website</a> &nbsp;·&nbsp;
+                  <a href="mailto:hello@oliveseedsdesign.com" style="color:#7a9e7e;text-decoration:underline;">hello@oliveseedsdesign.com</a> &nbsp;·&nbsp;
+                  <a id="footer-unsub" href="https://oliveseedsdesign.com/unsubscribe" style="color:#7a9e7e;text-decoration:underline;">Unsubscribe</a>
+                </div>
+                <!-- Legal -->
+                <div style="font-family:Georgia,serif;font-size:10px;color:#2d4a31;line-height:1.6;">You received this email because you subscribed to Olive Seeds Design Studio updates.<br>© 2025 Olive Seeds Design Studio. All rights reserved.<br>This email complies with the CAN-SPAM Act &amp; GDPR.</div>
+              </td>
+            </tr>
+
+          </tbody>
+        </table>
+        <!-- /email -->
+
+      </div><!-- /email-preview-wrapper -->
+    </div><!-- /preview-area -->
+
+  </div><!-- /builder-body -->
+</div><!-- /builder-shell -->
+
+<!-- Toast -->
+<div class="copy-toast" id="toast">✅ Copied to clipboard!</div>
+
+<!-- ═══════════════════ JAVASCRIPT ═══════════════════ -->
+<script>
+  /* ── Section toggle ── */
+  function toggleSection(id) {
+    const sec = document.getElementById('sec-' + id);
+    const arr = document.getElementById('arr-' + id);
+    const collapsed = sec.classList.toggle('collapsed');
+    arr.textContent = collapsed ? '▸' : '▾';
+  }
+
+  /* ── Text sync ── */
+  function syncField(id, value) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = value;
+  }
+
+  /* ── Color sync ── */
+  function syncColor(type, value) {
+    if (type === 'primary') {
+      document.querySelectorAll('[data-primary]').forEach(el => el.style.background = value);
+      const cta = document.getElementById('cta-btn');
+      if (cta) cta.style.background = value;
+    }
+    if (type === 'accent') {
+      // Update accent elements
+    }
+  }
+
+  /* ── CTA URL ── */
+  function syncCTAUrl(url) {
+    const btn = document.getElementById('cta-btn');
+    if (btn) btn.href = url;
+  }
+
+  /* ── Social URLs ── */
+  function syncSocialUrl(key, url) {
+    const map = { insta: 'footer-insta', fb: 'footer-fb', unsub: 'footer-unsub' };
+    const el = document.getElementById(map[key]);
+    if (el) el.href = url;
+  }
+
+  /* ── Image Upload ── */
+  function handleImageUpload(input, targetId, zoneId, thumbId) {
+    const file = input.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = function(e) {
+      const dataUrl = e.target.result;
+      const zone = document.getElementById(zoneId);
+      const thumb = document.getElementById(thumbId);
+      const target = document.getElementById(targetId);
+
+      // Show thumb in sidebar
+      thumb.src = dataUrl;
+      thumb.style.display = 'block';
+      zone.classList.add('has-image');
+      zone.querySelector('.upload-title').textContent = '✅ ' + file.name.substring(0, 20) + (file.name.length > 20 ? '…' : '');
+      zone.querySelector('.upload-sub').textContent = 'Click to replace image';
+
+      // Update preview
+      if (target) {
+        target.innerHTML = '';
+        target.style.background = 'none';
+        target.style.backgroundImage = 'none';
+        target.style.padding = '0';
+        target.style.display = 'block';
+        if (targetId === 'hero-img') {
+          target.style.width = '600px';
+          target.style.height = '300px';
+          target.style.overflow = 'hidden';
+          target.style.position = 'relative';
+        }
+        const img = document.createElement('img');
+        img.src = dataUrl;
+        img.style.width = '100%';
+        img.style.height = '100%';
+        img.style.objectFit = 'cover';
+        img.style.display = 'block';
+        target.appendChild(img);
+      }
+    };
+    reader.readAsDataURL(file);
+  }
+
+  /* ── Subject/Preview selectors ── */
+  function selectSubject(el, text) {
+    document.querySelectorAll('.subject-tag').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+  }
+  function selectPreview(el, text) {
+    document.querySelectorAll('.preview-tag').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+  }
+
+  /* ── Mobile View Toggle ── */
+  let mobileMode = false;
+  function toggleMobileView() {
+    mobileMode = !mobileMode;
+    const wrapper = document.getElementById('email-preview-wrapper');
+    wrapper.style.width = mobileMode ? '375px' : '600px';
+    wrapper.style.transition = 'width 0.3s ease';
+  }
+
+  /* ── Export HTML ── */
+  function exportHTML() {
+    const emailTable = document.getElementById('email-preview-wrapper').innerHTML;
+    const fullHTML = `<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <!--[if mso]>
+  <noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript>
+  <![endif]-->
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { margin: 0 !important; padding: 0 !important; background: #f5f0e8; font-family: Georgia, 'Times New Roman', serif; }
+    table { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; display: block; }
+    @media only screen and (max-width: 600px) {
+      .mobile-full { width: 100% !important; max-width: 100% !important; }
+      .mobile-stack { display: block !important; width: 100% !important; }
+      .mobile-pad { padding: 20px !important; }
+      h1 { font-size: 22px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0;padding:0;background:#f5f0e8;">
+  <center>${emailTable}</center>
+</body>
+</html>`;
+    const blob = new Blob([fullHTML], { type: 'text/html' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'olive-seeds-email.html';
+    a.click();
+    URL.revokeObjectURL(url);
+    showToast('✅ Email HTML exported!');
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2800);
+  }
+</script>
+</body>
+</html>
